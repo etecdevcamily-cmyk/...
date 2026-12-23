@@ -668,15 +668,17 @@
     function renderFinalPage() {
       pageArt.innerHTML = `
         <div class="final-container">
-          <h2 class="final-header">De o play</h2>
+          <h2 class="final-header">Dê o play</h2>
           <iframe
             class="spotify-player"
             title="Meu talismã, de IZA, no Spotify"
             src="https://open.spotify.com/embed/track/72YrjoMc3lGQIL3fZc1XDB?theme=0"
             width="100%"
-            height="352"
+            height="152"
             allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
           </iframe>
+          <a href="https://open.spotify.com/track/72YrjoMc3lGQIL3fZc1XDB" target="_blank" rel="noopener"
+             style="color: var(--book-gold); margin-top: 16px;">Abrir no Spotify</a>
         </div>
       `;
     }
